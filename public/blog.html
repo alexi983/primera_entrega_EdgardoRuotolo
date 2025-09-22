@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starlink - Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans flex flex-col min-h-screen">
+
+  <nav class="fixed top-0 left-0 w-full bg-gray-900/90 backdrop-blur-md z-50 flex items-center justify-between p-6 shadow-lg">
+      <img src="assets/logo.png" alt="Starlink Logo" class="h-10 w-auto">
+      <div class="space-x-6">
+          <a href="index.html" class="hover:text-blue-400">Inicio</a>
+          <a href="nosotros.html" class="hover:text-blue-400">Nosotros</a>
+          <a href="blog.html" class="hover:text-blue-400">Blog</a>
+          <a href="contacto.html" class="hover:text-blue-400">Contacto</a>
+      </div>
+  </nav>
+
+  <main class="flex-grow mt-28 px-4 md:px-12">
+    <h1 class="text-4xl font-bold mb-8 text-center">Nuestros Planes</h1>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-10">
+      <button onclick="mostrarCategoria('residencial')" class="px-5 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Residencial</button>
+      <button onclick="mostrarCategoria('itinerante')" class="px-5 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Itinerante</button>
+      <button onclick="mostrarCategoria('empresas')" class="px-5 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Empresas</button>
+    </div>
+
+    <div id="productos" class="space-y-8 max-w-3xl mx-auto">
+
+      <div class="categoria residencial hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">RESIDENCIAL LITE</h2>
+        <p class="text-gray-300 mb-2">Ideal para hogares pequeños y con poco uso</p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">29 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Datos básicos ilimitados * Impuestos/tarifas incluidos en el precio en toda LatAm, excepto México</p>
+        <a href="blog/articulo1.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+      <div class="categoria residencial hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">RESIDENCIAL</h2>
+        <p class="text-gray-300 mb-2">Ideal para hogares</p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">40 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Datos ilimitados * Impuestos/tarifas incluidos en el precio en toda LatAm, excepto México</p>
+        <a href="blog/articulo2.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+      <div class="categoria itinerante hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">ITINERANTE DE 50 GB</h2>
+        <p class="text-gray-300 mb-2"> Ideal para viajes poco frecuentes e individuales con poco uso </p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">40 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Datos del plan Itinerante de 50 GB * Impuestos/tarifas incluidos en el precio en toda LatAm, excepto México</p>
+        <a href="blog/articulo3.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+      <div class="categoria itinerante hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">ITINERANTE ILIMITADO</h2>
+        <p class="text-gray-300 mb-2"> Ideal para autocaravanas, casas rodantes, viajeros y para trabajar en cualquier lugar </p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">89 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Datos del plan Itinerante Ilimitado ** Impuestos/tarifas incluidos en el precio en toda LatAm, excepto México</p>
+        <a href="blog/articulo4.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+      <div class="categoria empresas hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">PRIORIDAD LOCAL: 50 GB</h2>
+        <p class="text-gray-300 mb-2">Ideal para conectividad de respaldo y pequeñas empresas</p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">38 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Datos ilimitados, soporte para mejor calidad</p>
+        <a href="blog/articulo5.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+      <div class="categoria empresas hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">PRIORIDAD LOCAL: 500 GB</h2>
+        <p class="text-gray-300 mb-2">Ideal para pequeñas empresas que necesitan un ancho de banda inferior al promedio, por ejemplo, de 2 a 4 usuarios</p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">98 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Datos ilimitados con prioridad, soporte 24/7</p>
+        <a href="blog/articulo6.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+      <div class="categoria empresas hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">PRIORIDAD LOCAL: 1 TB</h2>
+        <p class="text-gray-300 mb-2">Ideal para pequeñas y medianas empresas que necesitan un ancho de banda promedio, por ejemplo, de 5 a 10 usuarios</p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">173 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Datos ilimitados, soporte avanzado y SLA garantizado</p>
+        <a href="blog/articulo7.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+      <div class="categoria empresas hidden p-6 bg-gray-800 rounded-lg shadow-lg">
+        <h2 class="text-xl font-bold mb-2">PRIORIDAD LOCAL: 2 TB</h2>
+        <p class="text-gray-300 mb-2">Ideal para medianas empresas que necesitan un ancho de banda superior al promedio, por ejemplo, de 10 a 20 usuarios</p>
+        <p class="text-lg font-semibold text-blue-400 mb-2">323 €/mes</p>
+        <p class="text-sm text-gray-400 mb-4">Máxima velocidad, soporte dedicado exclusivo y redundancia</p>
+        <a href="blog/articulo8.html" class="px-4 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg">Ver más</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-gray-800 text-center text-gray-400 p-6 mt-10">
+    Starlink © 2025
+  </footer>
+
+  <script>
+    function mostrarCategoria(cat) {
+      document.querySelectorAll(".categoria").forEach(el => el.classList.add("hidden"));
+      document.querySelectorAll("." + cat).forEach(el => el.classList.remove("hidden"));
+    }
+  </script>
+
+</body>
+</html>
